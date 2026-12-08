@@ -4,13 +4,26 @@
   "versions": [
     {
       "version": {
-        "env": "VALKEY91"
+        "env": "VALKEY92"
       },
       "variants": [
         {
           "short": [
             "{minor}",
             "{major}"
+          ],
+          "full": "{version}"
+        }
+      ]
+    },
+    {
+      "version": {
+        "env": "VALKEY91"
+      },
+      "variants": [
+        {
+          "short": [
+            "{minor}"
           ],
           "full": "{version}"
         }

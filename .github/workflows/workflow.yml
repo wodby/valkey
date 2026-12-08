@@ -18,6 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  VALKEY92: '9.2.1'
   VALKEY91: '9.1.4'
   VALKEY90: '9.0.8'
   VALKEY81: '8.1.12'
@@ -34,7 +35,8 @@ jobs:
         run: |
           cat << 'EOF' > versions.json
           [
-            {"key": "valkey91", "version": "${{ env.VALKEY91 }}", "latest": "1", "latest_major": "1"},
+            {"key": "valkey92", "version": "${{ env.VALKEY92 }}", "latest": "1", "latest_major": "1"},
+            {"key": "valkey91", "version": "${{ env.VALKEY91 }}", "latest": "", "latest_major": ""},
             {"key": "valkey90", "version": "${{ env.VALKEY90 }}", "latest": "", "latest_major": ""},
             {"key": "valkey81", "version": "${{ env.VALKEY81 }}", "latest": "", "latest_major": "1"},
             {"key": "valkey80", "version": "${{ env.VALKEY80 }}", "latest": "", "latest_major": ""},
