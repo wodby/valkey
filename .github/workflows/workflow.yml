@@ -21,7 +21,7 @@ env:
   VALKEY92: '9.2.2'
   VALKEY91: '9.1.5'
   VALKEY90: '9.0.9'
-  VALKEY81: '8.1.12'
+  VALKEY81: '8.1.13'
   VALKEY80: '8.0.13'
   VALKEY72: '7.2.16'
 
