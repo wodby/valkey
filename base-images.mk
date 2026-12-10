@@ -8,7 +8,7 @@ BASE_IMAGE_DIGEST_8.0.13-alpine := sha256:b23de67413bb65ba0f5b8305b4da0826150c58
 BASE_IMAGE_DIGEST_8.1.12-alpine := sha256:c3b7a10e8080c9de0c61791a78c791b293fa440e791d7b67bcd2be968f3446a7
 BASE_IMAGE_DIGEST_9.0.8-alpine := sha256:872ac731782f040b1ce95c35b67e48bdcaaee7f229a314378e3124877940803a
 BASE_IMAGE_DIGEST_9.1.4-alpine := sha256:b5ad35cc4be7a7a7188cbcc76dbd319dfa1b1d65b7bca00dbf67b1b6ca31aeff
-BASE_IMAGE_DIGEST_9.2.1-alpine := sha256:89a978dab433c98ba6dfcd06cb94a8adb57ccc465306d35e4e03bd3ce5083b66
+BASE_IMAGE_DIGEST_9.2.2-alpine := sha256:ae04a5023e8dcdcf6aee74542ca38e1e55769bad888e7b2fb99c232b6a63b21a
 
 # Fail before building when a version or variant has no reviewed pin.
 BASE_IMAGE = $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG)@$(or $(BASE_IMAGE_DIGEST_$(BASE_IMAGE_TAG)),$(error No base image digest for $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG); update base-images.mk))
